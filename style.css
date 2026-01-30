@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Arial', sans-serif;
+}
+
+header{
+   
+    margin-top: 45px;
+    margin-left: 42;
+    
+   
+}
+
+.link-menu{
+    text-decoration: none;
+    color: rgb(37, 30, 30);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0.875px;
+    cursor: pointer;
+    margin-right: 32px;
+    margin-left: 32px;
+}
+
+.button-sign-up{
+    background: #6fbf44;
+    border: 1px solid #4cb538;
+    border-radius: 6px;
+    width: 124px;
+    height: 51px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    letter-spacing: 0.875px;
+    color: #FFFFFF;
+}
+
+img{
+    margin: 163px 32px 0 123px;
+    width: 500px;
+    display: inline-block;
+}
+div{
+    display: inline-block;
+    width: 493px;
+}
+
+h1{
+    font-size: 62px;
+    font-weight:700;
+    line-height: 82px;
+    letter-spacing: 0.596154px;
+    color: #1f2f56;
+}
+
+p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    letter-spacing: 0.821429px;
+    color: #7b8bb2;
+    width: 445px;
+}
+
+.button-get{
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    width: 160px;
+    height: 51px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    letter-spacing: 0.875px;
+    color: #1fd455;
+    margin-top: 32px;
+}
